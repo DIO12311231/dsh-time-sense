@@ -1,0 +1,9 @@
+# Time sense: one runtime prompt context with a refreshed clock reading.
+# `refreshIntervalMs` is the minimum gap between two written readings for one
+# session (0 writes a fresh reading on every request). Set `timeZone` to any
+# IANA zone name to display that zone instead of the process zone.
+- insert:
+    - id: time-sense
+      name: '@local/time-sense'
+      config:
+        refreshIntervalMs: 60000

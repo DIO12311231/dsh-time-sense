@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="18" cy="18" r="10.5" stroke="url(#time-sense-ring)" stroke-width="2.2"/>
+  <path d="M18 7.5A10.5 10.5 0 0 1 28.34 19.82" stroke="#8FC2FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 18V12.4" stroke="url(#time-sense-ring)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 18L22.1 20.6" stroke="url(#time-sense-ring)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="18" cy="18" r="1.5" fill="#4A65E8"/>
+  <defs>
+    <linearGradient id="time-sense-ring" x1="12" y1="9" x2="25" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+</svg>

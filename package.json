@@ -1,0 +1,22 @@
+{
+  "name": "@local/time-sense",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Model-facing clock context: current time, conversation age, time since the last user message, the away gap before it, and idle time.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Time sense",
+    "description": "Gives the model a clock reading on every request: the current local time, how long the conversation has lasted, how long the latest user message has been in progress, and how long the session sat idle before that message. A reading is present in every request; a new sample is written at most once per minute and immediately when a new user message arrives, and each written sample restates the whole runtime-context snapshot, not only this reading. Change the row's refreshIntervalMs in cordis.patch.yml (0 samples every request, larger values write fewer snapshots) and set timeZone to pin an IANA display zone instead of the host process zone. Disable it in Plugins to return to the default behavior."
+  }
+}
